@@ -18,6 +18,24 @@ Coverage Support
 
 Currently, coveralls.net supports opencover, monocov and Visual Studio's vstest.console.exe/CodeCoverage.exe tools. See the full tool support list, and future support here: [Coverage-Support](https://github.com/csMACnz/coveralls.net/wiki/Coverage-Support)
 
+Issues
+------
+
+Follow development progress, report bugs and suggest features using [github issues](https://github.com/csMACnz/coveralls.net/issues) (also available at [waffle.io](https://waffle.io/csmacnz/coveralls.net))
+
+Follow The App
+--------------
+
+You can ask questions and get updates using the twitter account [coveralls.net (@coverallsdotnet)[https://twitter.com/coverallsdotnet].
+
+Contributers
+------------
+
+Mark Clearwater (Primary Owner)
+* [@csMACnz](https://twitter.com/csmacnz) on twitter
+* [csMACnz](https://github.com/csMACnz) on github
+* <csmacnz@csmac.co.nz> on email
+
 Badges
 ------
 
