@@ -1,12 +1,17 @@
 
 <img align="right" width="256px" height="256px" src="http://res.cloudinary.com/csmacnz/image/upload/v1419318612/coverallsNet-256_lnjetq.svg">
 
-Coveralls uploader for .Net Code coverage of your C# source code. Should work with any code files that get reported with the supported coverage tools, but the primary focus is CSharp.
+Coveralls uploader for .Net Code coverage of your C# source code. Should work with any code files that get reported with the supported coverage tools, but the primary focus is CSharp.  
 
 Samples
 -------
 
 Sample applications using Coveralls.net to publish their results can be found in the [csmacnz/Coveralls.net-Samples](https://github.com/csmacnz/Coveralls.net-Samples) Project.
+
+Nuget
+-----
+
+The package is available on nuget, which includes the .Net executable that runs on .net on windows and mono on linux.  You can view the [nuget package page](http://nuget.org/packages/coveralls.net/) for more details.
 
 Coverage Support
 ----------------
