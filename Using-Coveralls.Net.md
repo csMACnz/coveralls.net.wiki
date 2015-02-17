@@ -7,7 +7,7 @@ Visual Studio
 
 view a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/xunit-dynamiccodecoverage-appveyor/appveyor.yml)
 
-Open Cover
+OpenCover
 ----------
 
 view a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/nunit-opencover-appveyor/appveyor.yml)
