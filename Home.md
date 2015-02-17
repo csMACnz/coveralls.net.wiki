@@ -11,6 +11,7 @@ Sample applications using Coveralls.net to publish their results can be found in
 Coverage Support
 ----------------
 
+Currently, coveralls.net supports opencover, monocov and Visual Studio's vstest.console.exe/CodeCoverage.exe tools. See the full tool support list, and future support here: [Coverage-Support](https://github.com/csMACnz/coveralls.net/wiki/Coverage-Support)
 
 Badges
 ------
