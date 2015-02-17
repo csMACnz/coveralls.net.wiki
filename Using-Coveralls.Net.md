@@ -5,15 +5,15 @@ The [Main.usage.txt](https://github.com/csMACnz/coveralls.net/blob/master/src/cs
 Visual Studio
 -------------
 
-view a usecase if this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/xunit-dynamiccodecoverage-appveyor/appveyor.yml)
+view a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/xunit-dynamiccodecoverage-appveyor/appveyor.yml)
 
 Open Cover
 ----------
 
-view a usecase if this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/nunit-opencover-appveyor/appveyor.yml)
+view a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/nunit-opencover-appveyor/appveyor.yml)
 
 monocov
 -------
 
-view a usecase if this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/xunit-monocov-travisci/.travis.yml)
+view a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/xunit-monocov-travisci/.travis.yml)
 
