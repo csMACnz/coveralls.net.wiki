@@ -3,6 +3,8 @@
 
 Coveralls uploader for .Net Code coverage of your C# source code. Should work with any code files that get reported with the supported coverage tools, but the primary focus is CSharp.  
 
+The aim of this tool is to be the go-to .Net Coverage publisher to [coveralls.io](https://coveralls.io/) for all code coverage tools that work with .Net code, on windows and linux/mac (with mono).
+
 Samples
 -------
 
