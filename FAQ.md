@@ -1,0 +1,3 @@
+**The version keeps changing when I update through nuget, how do I make my path to the csmacnz.coveralls.exe file in the packages folder dynamic in PowerShell?**
+
+you can use `$coveralls = (Resolve-Path "src/packages/coveralls.net.*/csmacnz.coveralls.exe").ToString()` to resolve and store the path, then you can call it using `.$coveralls --monocov ...`.  Just make sure you only reference one version of the nuget package, or else this will not work.
