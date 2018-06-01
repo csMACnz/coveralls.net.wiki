@@ -5,15 +5,21 @@ The [Main.usage.txt](https://github.com/csMACnz/coveralls.net/blob/master/src/cs
 Visual Studio
 -------------
 
-view a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/xunit-dynamiccodecoverage-appveyor/appveyor.yml)
+View a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/xunit-dynamiccodecoverage-appveyor/appveyor.yml)
 
 OpenCover
 ----------
 
-view a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/nunit-opencover-appveyor/appveyor.yml)
+View a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/nunit-opencover-appveyor/appveyor.yml)
+
+Coverlet
+--------
+
+View a usecase of this [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/core-xunit-coverlet-appveyor/appveyor.yml)
 
 monocov
 -------
 
 view a usecase of this  [here](https://github.com/csMACnz/Coveralls.net-Samples/blob/xunit-monocov-travisci/.travis.yml)
 
+Is your example missing?  Check the [Samples Readme](https://github.com/csMACnz/Coveralls.net-Samples/blob/master/README.md) for a full list of all completed examples, or the list of branches for any work-in-progress solutions that you may find useful.
