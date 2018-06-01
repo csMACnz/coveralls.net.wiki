@@ -1,9 +1,9 @@
 
 <img align="right" width="256px" height="256px" src="http://res.cloudinary.com/csmacnz/image/upload/v1419318612/coverallsNet-256_lnjetq.svg">
 
-Coveralls uploader for .Net Code coverage of your C# source code. Should work with any code files that get reported with the supported coverage tools, but the primary focus is CSharp.  
+Coveralls uploader for .Net Code coverage of your C# source code. Should work with any code files that get reported with the supported coverage tools, but the primary focus is CSharp, and the .Net ecosystem of tooling.
 
-The aim of this tool is to be the go-to .Net Coverage publisher to [coveralls.io](https://coveralls.io/) for all code coverage tools that work with .Net code, on windows and linux/mac (with mono).
+The aim of this tool is to be the go-to .Net Coverage publisher to [coveralls.io](https://coveralls.io/) for all code coverage tools that work with .Net code, on windows and linux/mac (with mono and dotnet).
 
 Samples
 -------
@@ -13,7 +13,12 @@ Sample applications using Coveralls.net to publish their results can be found in
 Nuget
 -----
 
-The package is available on nuget, which includes the .Net executable that runs on .net on windows and mono on linux.  You can view the [nuget package page](http://nuget.org/packages/coveralls.net/) for more details.
+The package is available on nuget, now as a dotnet tool (as of dotnet 2.1 support in version 1.0.0). This tool runs cross platform under the dotnet sdk.  There is also (as of 1.0.0) zip versions that are stand-alone apps targeting specific platforms. You can find links to these [under GitHub Releases](https://github.com/csMACnz/coveralls.net/releases).
+
+Version 0.7.0 and 0.8.0 are available on nuget, which include the .Net executable that runs on .net on windows and mono on linux.
+
+You can view the [nuget package page](http://nuget.org/packages/coveralls.net/) for more details.
+
 
 Coverage Support
 ----------------
@@ -46,17 +51,18 @@ For fun, here are the project's badges:
 [![License](http://img.shields.io/:license-mit-blue.svg)](http://csmacnz.mit-license.org)
 [![NuGet](https://img.shields.io/nuget/v/coveralls.net.svg)](https://www.nuget.org/packages/coveralls.net)
 [![NuGet](https://img.shields.io/nuget/dt/coveralls.net.svg)](https://www.nuget.org/packages/coveralls.net)
-[![Badges](http://img.shields.io/:badges-14/14-ff6799.svg)](https://github.com/badges/badgerbadgerbadger)
+[![Badges](http://img.shields.io/:badges-22/22-ff6799.svg)](https://github.com/badges/badgerbadgerbadger)
 
-[![Build status](https://ci.appveyor.com/api/projects/status/m9hqgm8a38s4vke1?svg=true)](https://ci.appveyor.com/project/MarkClearwater/coveralls-net)
-[![Travis Build Status](https://img.shields.io/travis/csMACnz/coveralls.net.svg)](https://travis-ci.org/csMACnz/coveralls.net)
-
-[![Coverage Status](https://img.shields.io/coveralls/csMACnz/coveralls.net.svg)](https://coveralls.io/r/csMACnz/coveralls.net)
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/3696/badge.svg)](https://scan.coverity.com/projects/3696)
 
 [![Stories in Backlog](https://badge.waffle.io/csmacnz/coveralls.net.png?label=backlog&title=Backlog)](https://waffle.io/csmacnz/coveralls.net)
 [![Stories in Ready](https://badge.waffle.io/csmacnz/coveralls.net.png?label=ready&title=Ready)](https://waffle.io/csmacnz/coveralls.net)
 [![Stories in progress](https://badge.waffle.io/csmacnz/coveralls.net.png?label=in%20progress&title=In%20Progress)](https://waffle.io/csmacnz/coveralls.net)
+[![Stories in next release](https://badge.waffle.io/csmacnz/coveralls.net.png?label=in%20next%20release&title=In%20Next%20Release)](https://waffle.io/csmacnz/coveralls.net)
 [![Issue Stats](http://www.issuestats.com/github/csMACnz/coveralls.net/badge/pr)](http://www.issuestats.com/github/csMACnz/coveralls.net)
 [![Issue Stats](http://www.issuestats.com/github/csMACnz/coveralls.net/badge/issue)](http://www.issuestats.com/github/csMACnz/coveralls.net)
-[![Gratipay](http://img.shields.io/gratipay/csMACnz.svg)](https://gratipay.com/csMACnz/)
+
+
+[![Source Browser](https://img.shields.io/badge/Browse-Source-green.svg)](http://sourcebrowser.io/Browse/csMACnz/coveralls.net)
+[![Open Hub](https://img.shields.io/badge/Open-Hub-0185CA.svg)](https://www.openhub.net/p/coverallsdotnet)
+[![Documentation Status](https://readthedocs.org/projects/coverallsnet/badge/?version=latest)](https://readthedocs.org/projects/coverallsnet/?badge=latest)
